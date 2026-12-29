@@ -3,12 +3,12 @@ const profil = {
   nama: "Muhammad Alif Dzakii Ikhsan Sofyan",
   inisial: "MADIS",
   peran: "Bachelor of Mechanical Engineering<br>Universitas Sebelas Maret",
-  foto: "pp.jpeg",
+  foto: "images/profile.jpg",
   email: "ikhsan090607@gmail.com",
   linkedin: "https://www.linkedin.com/in/muhammad-alif-dzakii-ikhsan-sofyan-847679420/",
   instagram: "https://instagram.com/reyana.sn",
   github: "https://github.com/reyana-sn",
-  cv: "cv.pdf"
+  cv: "files/cv.pdf"
 };
 
 // Link Google Form dan link CSV dari Google Sheets (tempel di antara tanda kutip)
@@ -22,13 +22,13 @@ const menu = [
   ["experience.html", "Experience"],
   ["competition.html", "Competitions & Achievements"],
   ["program.html", "Program & training"],
-  ["workshop.html", "Workshop & Sertificate"],
+  ["workshop.html", "Workshop & Certificate"],
   ["project.html", "Project"],
-  ["galerry.html", "Galerry"]
+  ["galerry.html", "Gallery"]
 ];
 
 // ===== BAGIAN DI BAWAH INI TIDAK PERLU DIUBAH =====
-const halaman = location.pathname.split("/").pop() || "index.html";
+const halaman = location.pathname.split("/").pop() || "home.html";
 
 const menuHtml = menu
   .map(([url, teks]) => `<a href="${url}"${url === halaman ? ' aria-current="page"' : ""}>${teks}</a>`)
@@ -40,7 +40,7 @@ document.getElementById("side").innerHTML = `
       <img src="${profil.foto}" alt="Foto ${profil.nama}" onerror="this.style.display='none'">
     </div>
   </div>
-  <div class="name"><a href="index.html">${profil.nama}</a></div>
+  <div class="name"><a href="home.html">${profil.nama}</a></div>
   <p class="role">${profil.peran}</p>
   <nav class="menu" aria-label="Menu halaman">${menuHtml}</nav>
   <ul class="links">
@@ -55,7 +55,7 @@ document.getElementById("side").innerHTML = `
 document.querySelector(".shell").insertAdjacentHTML("beforebegin", `
   <div class="banner">
     <div class="frame">
-      <img src="banner.jpg" alt="" onerror="this.style.display='none'">
+      <img src="images/banner.jpg" alt="" onerror="this.style.display='none'">
     </div>
   </div>`);
 
