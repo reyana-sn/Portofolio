@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-judul="Project">
+<div class="shell">
+
+  <aside class="side" id="side"></aside>
+
+  <main class="content">
+    <a class="back" href="home.html">Back to Home</a>
+    <h1 class="page-title">Project</h1>
+    <p class="page-intro">Academic, personal, and technical projects</p>
+
+    <div class="projects">
+
+      <!-- Salin seluruh blok <article class="project"> sampai </article> untuk menambah proyek -->
+      <article class="project">
+        <div class="photos">
+          <div class="album" data-judul="Fluid Temperature Monitor">
+            <img src="images/uas-3.jpg" alt="Printing the enclosure">
+            <img src="images/uas-6.jpg" alt="Temperature reading on the LCD">
+            <img src="images/uas-1.jpg" alt="Wiring diagram">
+            <img src="images/uas-2.jpg" alt="Enclosure in the slicer">
+            <img src="images/uas-4.jpg" alt="Soldered perfboard">
+            <img src="images/uas-5.jpg" alt="Assembling the device">
+          </div>
+        </div>
+        <h3>Fluid Temperature Monitor<span class="badge">Final Exam</span></h3>
+        <p>Built a fluid temperature measurement device for a final exam project. A waterproof DS18B20 sensor is read by an ESP32 and shown on a 16x2 LCD. The circuit was soldered on a perfboard and housed in a custom 3D-printed enclosure.</p>
+        <p class="tags">ESP32 · DS18B20 · 3D Printing</p>
+      </article>
+
+      <article class="project">
+        <div class="photos">
+          <div class="album" data-judul="Running Text Project">
+            <img src="images/running-text-1.jpg" alt="Running text project, presentation at the company">
+            <img src="images/running-text-2.jpg" alt="Running text project, handover">
+          </div>
+        </div>
+        <h3>Running Text Project</h3>
+        <p>A technical school project focused on assembling and testing running text displays, providing hands-on experience with electronic components, wiring, and basic troubleshooting.</p>
+        <p class="tags">Electronics · Assembly · Wiring</p>
+      </article>
+
+    </div>
+
+    <footer class="footer"><p>&copy; 2025&ndash;2026 M.A.Dzakii Ikhsan S.</p></footer>
+  </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
