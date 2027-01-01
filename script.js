@@ -8,7 +8,7 @@ const profil = {
   linkedin: "https://www.linkedin.com/in/muhammad-alif-dzakii-ikhsan-sofyan-847679420/",
   instagram: "https://instagram.com/reyana.sn",
   github: "https://github.com/reyana-sn",
-  cv: "files/cv.pdf"
+  cv: "CV_Muhammad_Alif_Dzakii_Ikhsan_Sofyan.pdf"
 };
 
 // Link Google Form dan link CSV dari Google Sheets (tempel di antara tanda kutip)
